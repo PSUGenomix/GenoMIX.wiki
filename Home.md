@@ -1,4 +1,6 @@
 # GenoMIX Workshops
+## Writing Galaxy tools for your own instance, and the world to see!
+Dec. 3rd, 2015 led by Boris Rebolledo-Jaramillo. This workshop instructed users on how to install their own custom tools on Galaxy. Simple, or complicated, as long as the tool can be run on the command line, it can be installed on Galaxy. The code used for two different examples can be found at [this link](https://psu.box.com/ws2-genomix).
 ## Forget R, Plot with Python Instead!
 Nov. 5th, 2015 led by Lila Rieber. This workshop introduced visualization methods and techniques using Python. The R code used to generate the original figure can be found [here](https://github.com/zfuller5280/GenoMIX/blob/Workshop1/ws1_codeR.r). The script used to generate the equivalent figure using Python can be found [here](https://github.com/zfuller5280/GenoMIX/blob/Workshop1/ws1_codePython.py). The data used for the workshop to create the figures is located [here](https://github.com/zfuller5280/GenoMIX/blob/Workshop1/ws1_data.txt). 
 The figure generated using Python:
